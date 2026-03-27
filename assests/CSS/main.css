@@ -1,37 +1,61 @@
 
 
 
+.header-Section .list{
 
-
-
- .Hero-Section {
-position: relative; 
-height: 100vh;
-background-image: url('./../img/Backimg.jpg');
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-
-} 
-
-
-
-
-
-.Hero-Section .contant {
-
-     margin: 350px auto; 
+  transition-property: color ; 
+  transition-duration: .8s;  
 }
 
 
 
+.header-Section .list a:hover{
+
+color: red;  
+}
+
+.header-Section  h1{
+   transition-property: color; 
+   transition-duration: .8s; 
+}
 
 
-.Hero-Section .menu {
+.header-Section  h1:hover{
 
-    display: none;   
+  color: red;  
+}
+
+
+.header-Section .menu {
+
+    display: none;    
     
    }
+
+.header-Section {  
+
+color: white;
+  position: fixed;
+  width: 100%;
+
+ 
+} 
+
+
+
+.Hero-Section .contant { 
+   background-image: url('./../img/Backimg.jpg');  
+  background-repeat: no-repeat;  
+  background-size: cover; 
+  height: 100vh; 
+  background-position: center;  
+    
+   
+}
+ 
+
+
+
 
 
 .contact-form button:hover {

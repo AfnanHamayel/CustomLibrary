@@ -154,7 +154,7 @@ gap:30px;
 
 .decoration{
 text-decoration:none;
-color:var(--white);
+color:white;
 font-size:14px;
 list-style: none; 
 list-style-type: none; 
